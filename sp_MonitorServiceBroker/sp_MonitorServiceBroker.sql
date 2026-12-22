@@ -14,7 +14,7 @@ BEGIN
 sp_MonitorServiceBroker by DataPaws
 Version: v1.0.2 - 06/22/2026
 Documentation: https://datapawsconsulting.com/resources/sp_MonitorServiceBroker
-GitHub: https://github.com/DataPaws/sp_MonitorServiceBroker
+GitHub: https://github.com/DataPaws/sp_MonitorToolkit/tree/main/sp_MonitorServiceBroker
 
 Description:
     This procedure monitors the status of service broker enabled databases and alerts when service broker is disabled,

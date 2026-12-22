@@ -18,7 +18,7 @@ BEGIN
 /*
 sp_MonitorTableTriggers by DataPaws
 Version: v1.1.0 - 10/26/2026
-GitHub: https://github.com/DataPaws/sp_MonitorTableTriggers
+GitHub: https://github.com/DataPaws/sp_MonitorToolkit/tree/main/sp_MonitorTableTriggers
 
 Description:
     Monitors specified table triggers across databases and sends an email

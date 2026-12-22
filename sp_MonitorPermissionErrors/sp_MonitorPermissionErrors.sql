@@ -20,7 +20,7 @@ BEGIN
 sp_MonitorPermissionErrors by DataPaws - https://datapawsconsulting.com
 Version: v1.0.0 - 06/20/2026
 Documentation: https://datapawsconsulting.com/resources/sp_MonitorPermissionErrors
-GitHub: https://github.com/DataPaws/sp_MonitorPermissionErrors
+GitHub: https://github.com/DataPaws/sp_MonitorToolkit/tree/main/sp_MonitorPermissionErrors
 
 Description:
     This procedure monitors SQL Server permission and login errors via Extended Events with configurable filters and summarized email alerts.

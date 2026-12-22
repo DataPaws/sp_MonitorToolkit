@@ -17,7 +17,7 @@ BEGIN
 sp_MonitorQueryStore By DataPaws
 Documentation: https://datapawsconsulting.com/sp_MonitorQueryStore
 Version: 02/16/2026 13:43
-GitHub: https://github.com/DataPaws/sp_MonitorQueryStore
+GitHub: https://github.com/DataPaws/sp_MonitorToolkit/tree/main/sp_MonitorQueryStore
 
 Requirements:
 	sp_ineachdb - From Brent Ozar's First Responder Kit - https://raw.githubusercontent.com/BrentOzarULTD/SQL-Server-First-Responder-Kit/main/sp_ineachdb.sql
