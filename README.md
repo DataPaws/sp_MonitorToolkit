@@ -1,8 +1,5 @@
 # sp_MonitorToolkit
-
-A collection of free SQL Server monitoring stored procedures from [DataPaws](https://datapawsconsulting.com).
-
-Each procedure has its own folder containing the script and its documentation.
+Our collection of SQL Server monitoring scripts by [DataPaws](https://datapawsconsulting.com).
 
 ## Procedures
 
@@ -13,8 +10,6 @@ Each procedure has its own folder containing the script and its documentation.
 | [sp_MonitorTableTriggers](sp_MonitorTableTriggers/) | Alerts when table triggers are disabled, missing, or cannot be checked | v1.1.0 | SQL Server 2017+, Database Mail |
 
 ## In development
-
-These are placeholders and are not ready to install.
 
 | Procedure | Planned purpose |
 |---|---|
